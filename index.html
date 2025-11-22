@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Appliances | Elevate Your Living</title>
+    <meta name="description" content="Discover the finest collection of luxury home appliances.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#" class="logo">LUXE HOME</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#collection">Collection</a></li>
+                    <li><a href="#innovations">Innovations</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" aria-label="Search">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <button class="icon-btn" aria-label="Cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <path
+                            d="M6 2L3 6V20C3 20.5304 3.21071 21.0391 3.58579 21.4142C3.96086 21.7893 4.46957 22 5 22H19C19.5304 22 20.0391 21.7893 20.4142 21.4142C20.7893 21.0391 21 20.5304 21 20V6L18 2H6Z">
+                        </path>
+                        <path d="M3 6H21"></path>
+                        <path
+                            d="M16 10C16 11.0609 15.5786 12.0783 14.8284 12.8284C14.0783 13.5786 13.0609 14 12 14C10.9391 14 9.92172 13.5786 9.17157 12.8284C8.42143 12.0783 8 11.0609 8 10">
+                        </path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-bg">
+                <img src="images/hero.png" alt="Modern Luxury Kitchen">
+            </div>
+            <div class="container hero-content">
+                <span class="eyebrow">The Future of Living</span>
+                <h1 class="hero-title">Designed for <br>Perfection.</h1>
+                <p class="hero-subtitle">Experience the ultimate blend of technology and aesthetics with our premium
+                    appliance collection.</p>
+                <a href="#collection" class="btn btn-primary">Explore Collection</a>
+            </div>
+        </section>
+
+        <!-- Featured Collection -->
+        <section id="collection" class="section collection">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Signature Series</h2>
+                    <p>Minimalist design, maximum performance.</p>
+                </div>
+
+                <div class="product-grid">
+                    <!-- Product 1 -->
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="images/fridge.png" alt="Smart Refrigerator">
+                            <span class="badge">New</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Obsidian Smart Fridge</h3>
+                            <p class="product-desc">AI-driven cooling with glass door display.</p>
+                            <div class="product-meta">
+                                <span class="price">$3,299</span>
+                                <button class="btn-link view-details" data-id="fridge">View Details</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 2 -->
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="images/washer.png" alt="Premium Washer">
+                        </div>
+                        <div class="product-info">
+                            <h3>SilentWave Washer</h3>
+                            <p class="product-desc">Ultra-quiet operation with steam clean technology.</p>
+                            <div class="product-meta">
+                                <span class="price">$1,899</span>
+                                <button class="btn-link view-details" data-id="washer">View Details</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 3 -->
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="images/stove.png" alt="Induction Range">
+                        </div>
+                        <div class="product-info">
+                            <h3>ProChef Induction Range</h3>
+                            <p class="product-desc">Precision temperature control for culinary mastery.</p>
+                            <div class="product-meta">
+                                <span class="price">$2,499</span>
+                                <button class="btn-link view-details" data-id="stove">View Details</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature/Banner Section -->
+        <section class="feature-banner">
+            <div class="container feature-inner">
+                <div class="feature-content">
+                    <h2>Smart Home Integration</h2>
+                    <p>Control your entire home ecosystem from a single app. Our appliances communicate seamlessly to
+                        optimize energy usage and simplify your life.</p>
+                    <a href="#" class="btn btn-outline">Learn More</a>
+                </div>
+                <div class="feature-image">
+                    <!-- Abstract tech/smart home image -->
+                    <img src="images/smarthome.png" alt="Smart Home Control">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#" class="logo">LUXE HOME</a>
+                <p>Redefining the modern home.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">Refrigeration</a></li>
+                        <li><a href="#">Laundry</a></li>
+                        <li><a href="#">Cooking</a></li>
+                        <li><a href="#">Dishwashers</a></li>
+                    </ul>
+                </div>
+                <div class="link-group">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Service Centers</a></li>
+                    </ul>
+                </div>
+                <div class="link-group">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2024 Luxe Home Appliances. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div id="product-modal" class="modal" aria-hidden="true">
+        <div class="modal-overlay" tabindex="-1" data-close></div>
+        <div class="modal-container" role="dialog" aria-modal="true">
+            <button class="modal-close" aria-label="Close modal" data-close>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="modal-content">
+                <div class="modal-image">
+                    <img id="modal-img" src="" alt="">
+                </div>
+                <div class="modal-details">
+                    <span id="modal-tag" class="eyebrow">Premium Collection</span>
+                    <h2 id="modal-title">Product Title</h2>
+                    <p id="modal-price" class="price-large">$0,000</p>
+                    <p id="modal-desc">Product description goes here.</p>
+
+                    <div class="specs-list">
+                        <h4>Specifications</h4>
+                        <ul id="modal-specs">
+                            <!-- Specs injected via JS -->
+                        </ul>
+                    </div>
+
+                    <div class="modal-actions">
+                        <button class="btn btn-primary">Add to Cart</button>
+                        <button class="btn btn-outline">Full Specs</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
